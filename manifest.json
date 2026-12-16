@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "apps": [
+    {
+      "id": "voice-studio",
+      "name": "Voice Studio",
+      "version": "1.0.0",
+      "description": "Voice Changer و Soundboard ویندوز",
+      "changelog": "نسخه آغازین",
+      "package_url": "https://github.com/YOUR-USERNAME/YOUR-REPO/releases/download/voice-studio-v1.0.0/VoiceStudio.zip",
+      "sha256": "",
+      "executable": "VoiceStudio.exe"
+    }
+  ]
+}
